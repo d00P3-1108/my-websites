@@ -1,0 +1,53 @@
+.city{
+   font-family: Arial, sans-serif;
+   font-size: 14px;
+   color: crimson;
+}
+
+
+
+/* ids use hashtag */
+#london {
+    background-color: aliceblue;
+    border: 1px solid blueviolet;
+    padding: 10px;
+    margin: 5px;
+}
+
+#Paris{
+    background-color: burlywood;
+    border: 1px solid blanchedalmond;
+    padding: 10px;
+    margin: 5px;
+}
+
+#toyko{
+    background-color: beige;
+    border: 1px solid pink;
+    padding: 10px;
+    margin: 5px;
+}
+
+#dope{
+    background-color: aquamarine;
+    border: 1px solid hotpink;
+    padding: 10px;
+    margin: 5px;
+}
+
+#gng{
+    background-color: rgb(255, 174, 24);
+    border: 1px solid rgb(5, 176, 255);
+    padding: 10px;
+    margin: 5px;
+}
+
+#kirk{
+    background-color: rgb(107, 2, 107);
+    border: 1px solid rgb(24, 187, 10);
+    padding: 10px;
+    margin: 5px;
+}
+
+
+

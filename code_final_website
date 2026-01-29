@@ -1,0 +1,12 @@
+<head> 
+        <title>Origin Of Christmas
+    </head>
+    <body> 
+    <!-- if you want things to show up 
+     on the page , you must pust them in the body tags -->
+      <body style="background-color:rgb(245, 240, 240)">
+          <!-- paragraph tags -->
+         <p style="color:red">Andy Villagomez</p> 
+         <hr>
+          <p style="color:rgb(1, 155, 1)">Christmas began as a mix of Christian beliefs and older traditions. For Christians, Christmas celebrates the birth of Jesus Christ, who they believe is the Son of God. The Bible talks about Jesus being born in Bethlehem, but it does not say the exact date. In the 4th century, church leaders decided to celebrate his birth on December 25. This choice helped fit the holiday into a time when people were already used to celebrating.</p>
+        <!-- hr is horizontal rule/line -->
